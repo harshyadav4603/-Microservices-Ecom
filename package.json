@@ -1,0 +1,9 @@
+{
+  "name": "kafka-test",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kafka connection test utilities",
+  "scripts": {
+    "test-kafka": "node test-kafka-connection.js"
+  }
+}

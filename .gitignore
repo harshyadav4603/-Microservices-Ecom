@@ -1,0 +1,22 @@
+﻿# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+.env
+
+# General
+.DS_Store
+.vscode/
+.idea/
+dist/
+build/
+coverage/
+*.log
